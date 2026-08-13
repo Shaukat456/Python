@@ -4,7 +4,6 @@ A **`while` loop** is used when you want Python to **keep repeating some code as
 
 The easiest way to remember it:
 
-> **`while` = “Jab tak ye condition true hai, kaam karte raho.”**
 
 ---
 
