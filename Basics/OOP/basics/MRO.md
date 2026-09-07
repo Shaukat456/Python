@@ -1,5 +1,3 @@
-Perfect 🔥 — let’s dive into **Python’s MRO (Method Resolution Order)**.
-This is the **engine behind `super()`** and multiple inheritance.
 
 ---
 
