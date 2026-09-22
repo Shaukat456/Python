@@ -1,6 +1,4 @@
-Absolutely. We’ll learn **Python Asynchronous Programming from the foundation**, not jump directly into `async/await`.
 
-Since you’re learning Python for ML/scientific computing, I’ll also keep pointing out **where async is actually useful in real projects** and where it is *not* useful.
 
 # Python Asynchronous Programming — Roadmap
 
